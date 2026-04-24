@@ -2210,9 +2210,10 @@ button:focus-visible {
 
   .hud {
     display: flex;
-    flex-wrap: wrap;
+    width: 100%;
+    flex-wrap: nowrap;
     justify-content: flex-start;
-    gap: 6px;
+    gap: 5px;
   }
 
   .icon-action {
@@ -2222,38 +2223,42 @@ button:focus-visible {
   .stat-pill,
   .xp-pill,
   .heart-bank {
+    flex: 0 1 auto;
     min-height: 38px;
-    padding: 7px 9px;
+    padding: 7px 8px;
   }
 
   .stat-pill {
-    grid-template-columns: 20px auto;
-    gap: 0 6px;
+    grid-template-columns: 18px auto;
+    gap: 0 5px;
   }
 
   .xp-pill {
-    grid-template-columns: 20px minmax(0, auto);
+    flex: 1 1 auto;
+    grid-template-columns: 18px minmax(0, auto);
     grid-template-rows: auto;
-    gap: 0 6px;
+    gap: 0 5px;
     min-width: 0;
   }
 
   .stat-pill svg {
-    width: 20px;
-    height: 20px;
+    width: 18px;
+    height: 18px;
   }
 
   .xp-pill svg {
-    width: 20px;
-    height: 20px;
+    width: 18px;
+    height: 18px;
   }
 
   .stat-pill strong {
-    font-size: 1rem;
+    font-size: 0.94rem;
   }
 
   .xp-pill strong {
-    font-size: 0.86rem;
+    min-width: 0;
+    font-size: 0.78rem;
+    white-space: nowrap;
   }
 
   .hud-xp-bar {
