@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Polish Quest">
+  <defs>
+    <linearGradient id="shield" x1="16" y1="4" x2="48" y2="60" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#b73a31"/>
+      <stop offset="1" stop-color="#5d1c18"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="12" y1="8" x2="52" y2="58" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff1bd"/>
+      <stop offset="1" stop-color="#d69d45"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="#081421"/>
+  <path d="M32 6 51 12v17c0 13-8 23-19 29C21 52 13 42 13 29V12L32 6Z" fill="url(#shield)" stroke="url(#gold)" stroke-width="3"/>
+  <path d="M21 25c5 2 8 1 11-6 3 7 6 8 11 6-3 4-5 8-4 15-4-3-7-4-7-4s-3 1-7 4c1-7-1-11-4-15Z" fill="#fff4d7"/>
+  <path d="M32 15v29" stroke="#d69d45" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M22 48h20" stroke="#d69d45" stroke-width="3" stroke-linecap="round"/>
+</svg>
