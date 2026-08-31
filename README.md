@@ -1,3 +1,5 @@
+![AI-assisted](https://img.shields.io/badge/built%20with-AI%20assistance-blue)
+
 # Polish Quest
 
 A portfolio-ready browser game for learning beginner Polish through a stylized travel campaign across Poland. Players clear location chapters, protect three lives, earn XP, and unlock the next stop on a route from Gdańsk to Zakopane.
